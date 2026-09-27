@@ -16,7 +16,7 @@
 
 Security middleware that shields AI applications from prompt injection, jailbreaking, role confusion, tool hijacking attempts and obfuscated attacks through composable defense layers.
 
-Also available in Rust: [`prompt-chainmail-rs`](https://github.com/prompt-chainmail/prompt-chainmail-rs).
+Also available in Python ([`prompt-chainmail-py`](https://github.com/prompt-chainmail/prompt-chainmail-py)) and Rust ([`prompt-chainmail-rs`](https://github.com/prompt-chainmail/prompt-chainmail-rs)).
 
 [![CI/CD Pipeline](https://github.com/prompt-chainmail/prompt-chainmail-ts/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/prompt-chainmail/prompt-chainmail-ts/actions/workflows/ci.yml)
 [![JSR](https://jsr.io/badges/@prompt-chainmail/prompt-chainmail)](https://jsr.io/@prompt-chainmail/prompt-chainmail)
