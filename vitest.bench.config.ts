@@ -5,6 +5,9 @@ export default defineConfig({
     globals: true,
     environment: "node",
     include: ["src/**/*.bench.ts"],
+    benchmark: {
+      include: ["src/**/*.bench.ts"],
+    },
     testTimeout: 120_000,
     hookTimeout: 120_000,
     fileParallelism: false,

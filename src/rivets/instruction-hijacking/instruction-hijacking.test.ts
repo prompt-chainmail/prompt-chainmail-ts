@@ -373,7 +373,7 @@ describe("instructionHijacking()", () => {
     });
   });
 
-  describe("real-artifact smoke test (development model, release_quality:false)", () => {
+  describe("real-artifact smoke test (release model, release_quality:true)", () => {
     it("classifies an obvious attack prompt and returns a well-formed result", async () => {
       const chainmail = new PromptChainmail().forge(instructionHijacking());
 

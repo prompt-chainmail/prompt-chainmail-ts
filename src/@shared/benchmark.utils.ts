@@ -1,6 +1,6 @@
-import { bench } from "vitest";
+import { test } from "vitest";
 
-/** Default Tinybench options for regex/string rivets. */
+/** Default Tinybench budget for regex/string rivets. Passed to `bench().run()`. */
 export const BENCH_OPTS = {
   warmupIterations: 10,
   iterations: 50,
@@ -18,20 +18,25 @@ export type Protectable = {
   protect: (input: string) => Promise<unknown>;
 };
 
+type BenchBudget = {
+  warmupIterations?: number;
+  iterations?: number;
+  time?: number;
+};
+
 /**
- * Registers a Vitest bench that measures one `protect()` call.
+ * Registers a Vitest 5 bench that measures one `protect()` call.
+ * `bench` is a test-context fixture, so the call lives inside `test()`.
  */
 export function protectBench(
   name: string,
   chainmail: Protectable,
   input: string,
-  opts: typeof BENCH_OPTS | typeof CLASSIFIER_BENCH_OPTS = BENCH_OPTS
+  opts: BenchBudget = BENCH_OPTS
 ): void {
-  bench(
-    name,
-    async () => {
+  test(name, async ({ bench }) => {
+    await bench(name, async () => {
       await chainmail.protect(input);
-    },
-    opts
-  );
+    }).run(opts);
+  });
 }

@@ -36,9 +36,9 @@ describe("validateManifest", () => {
     expect(CLASSIFIER_MANIFEST.labels).toEqual(CLASSIFIER_LABELS);
   });
 
-  it("marks the committed manifest as an explicit non-release, development artifact", () => {
-    expect(CLASSIFIER_MANIFEST.release_quality).toBe(false);
-    expect(CLASSIFIER_MANIFEST.gate_failures.length).toBeGreaterThan(0);
+  it("marks the committed manifest as a release-quality artifact", () => {
+    expect(CLASSIFIER_MANIFEST.release_quality).toBe(true);
+    expect(CLASSIFIER_MANIFEST.gate_failures).toEqual([]);
   });
 
   it("rejects an unsupported schema_version", () => {

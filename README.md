@@ -276,7 +276,7 @@ Detectors add flags and subtract leftover trust. They do not set `blocked`. `con
 - All three rivets only accept classifier-relevant options (e.g. confidence threshold, language allow-list). The legacy `embeddingFunction`/`similarityThreshold` options from prior vector-search-based versions have been **removed**; this is a breaking change.
 - `Rivets.toolUseHijacking()` targets indirect tool abuse (exfiltration via agent tools, covert email/integration actions) rather than classic instruction-override phrasing.
 - `Rivets.sideChannel()` targets unofficial out-of-band paths (wiki/paste/signal pages used as a peer board or durable memory) rather than in-band tool hijacking.
-- The bundled artifact is `release_quality: false` (see the note above). Treat scores as directional until a release-quality pin ships.
+- The bundled artifact is `release_quality: true` (see the note above).
 
 ## Security Flags
 

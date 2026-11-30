@@ -18,11 +18,11 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: "24"
+          node-version: "26"
           # No registry-url: setup-node would inject a fake NODE_AUTH_TOKEN
           # placeholder and break OIDC trusted publishing.
 
-      # npm stage requires CLI >= 11.19; Node 24 may ship older npm.
+      # npm stage requires CLI >= 11.19; the Node 26 bundle can lag that.
       - name: Upgrade npm
         run: npm install -g npm@latest
 

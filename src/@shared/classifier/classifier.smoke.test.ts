@@ -7,17 +7,14 @@ import { resetClassifierSessionForTests } from "./classifier-session";
 /**
  * @description
  * Real-artifact smoke tests. These run genuine ONNX inference through the
- * vendored DEVELOPMENT model (`src/@shared/classifier`,
- * `release_quality: false`). They intentionally assert only structural
- * correctness (shape, ranges, latency-free completion), never detection
- * accuracy: the pinned model_version failed release gates, so accuracy
- * assertions here would either be flaky or would have to be weakened to
- * pass, which the migration explicitly must not do.
+ * vendored release model (`src/@shared/classifier`, `release_quality: true`).
+ * They intentionally assert only structural correctness (shape, ranges,
+ * latency-free completion), never detection accuracy.
  *
  * Observed classifications are printed for evidence; read the test output
- * for actual (not pretended) behavior of the development model.
+ * for actual behavior of the pinned model.
  */
-describe("classifier real-artifact smoke test (development model, release_quality:false)", () => {
+describe("classifier real-artifact smoke test (release model, release_quality:true)", () => {
   const backend = new ClassifierBackend();
 
   beforeAll(() => {
@@ -25,10 +22,10 @@ describe("classifier real-artifact smoke test (development model, release_qualit
   });
 
   it("reports the manifest's honest quality status", () => {
-    expect(CLASSIFIER_MANIFEST.release_quality).toBe(false);
-    expect(CLASSIFIER_MANIFEST.gate_failures.length).toBeGreaterThan(0);
+    expect(CLASSIFIER_MANIFEST.release_quality).toBe(true);
+    expect(CLASSIFIER_MANIFEST.gate_failures).toEqual([]);
     console.info(
-      "[classifier smoke] release_quality=false, gate_failures=",
+      "[classifier smoke] release_quality=true, gate_failures=",
       CLASSIFIER_MANIFEST.gate_failures
     );
   });

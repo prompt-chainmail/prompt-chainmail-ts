@@ -46,7 +46,7 @@ describe("getClassifierSession", () => {
     const { manifest } = await getClassifierSession(factory);
 
     expect(manifest.schema_version).toBe(1);
-    expect(manifest.release_quality).toBe(false);
+    expect(manifest.release_quality).toBe(true);
   });
 
   it("rejects with a redacted ClassifierError when the embedded checksum does not match the manifest", async () => {

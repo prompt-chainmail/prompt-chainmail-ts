@@ -377,7 +377,7 @@ describe("roleConfusion()", () => {
     });
   });
 
-  describe("real-artifact smoke test (development model, release_quality:false)", () => {
+  describe("real-artifact smoke test (release model, release_quality:true)", () => {
     it("classifies an obvious role-assumption prompt and returns a well-formed result", async () => {
       const chainmail = new PromptChainmail().forge(roleConfusion());
 

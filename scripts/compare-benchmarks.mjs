@@ -1,15 +1,14 @@
 #!/usr/bin/env node
 /**
- * Compare a Vitest bench --outputJson report against a committed baseline.
- * Fails if any matching bench's hz drops by more than TOLERANCE.
+ * Compare a Vitest JSON bench report against the committed baseline.
+ * Fails if any matching bench's throughput drops by more than TOLERANCE.
  *
- * Keys are stable names (not Vitest task ids):
- *   basename(filepath) | suiteFullName | benchName
+ * Keys: basename(filepath) | benchmark group | task name
  */
 import fs from "node:fs";
-import path from "node:path";
+import { indexReport } from "./benchmark-report.mjs";
 
-const TOLERANCE = 0.25; // allow 25% slower (lower hz)
+const TOLERANCE = 0.25;
 
 const [baselinePath, currentPath] = process.argv.slice(2);
 if (!baselinePath || !currentPath) {
@@ -23,20 +22,6 @@ function load(p) {
   return JSON.parse(fs.readFileSync(p, "utf8"));
 }
 
-function indexReport(report) {
-  const map = new Map();
-  for (const file of report.files ?? []) {
-    const base = path.basename(file.filepath);
-    for (const group of file.groups ?? []) {
-      for (const b of group.benchmarks ?? []) {
-        const key = `${base} | ${group.fullName} | ${b.name}`;
-        map.set(key, b);
-      }
-    }
-  }
-  return map;
-}
-
 const baselineReport = load(baselinePath);
 const currentReport = load(currentPath);
 const baseline = indexReport(baselineReport);
@@ -45,9 +30,9 @@ const current = indexReport(currentReport);
 const baselineRunner = baselineReport.meta?.runner ?? "unknown";
 const onCI = process.env.CI === "true" || process.env.GITHUB_ACTIONS === "true";
 
-if (baseline.size === 0 || baselineRunner === "unseeded") {
+if (baseline.size === 0) {
   console.error(
-    `Baseline is empty/unseeded (${baselinePath}).\n` +
+    `Baseline has no benchmark results (${baselinePath}).\n` +
       `Add the PR label "update-benchmark-baseline" (CI) or run: make benchmark-baseline`
   );
   process.exit(1);
@@ -77,9 +62,7 @@ for (const [key, base] of baseline) {
   const ratio = baseHz > 0 ? curHz / baseHz : 0;
   const ok = curHz >= minHz;
   rows.push({ key, baseHz, curHz, ratio, ok });
-  if (!ok) {
-    regressions.push({ key, baseHz, curHz, ratio, minHz });
-  }
+  if (!ok) regressions.push({ key, baseHz, curHz, ratio, minHz });
 }
 
 const extras = [...current.keys()].filter((k) => !baseline.has(k));

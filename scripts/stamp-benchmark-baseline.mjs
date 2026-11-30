@@ -1,11 +1,10 @@
 #!/usr/bin/env node
 /**
- * Normalize a Vitest --outputJson report for committing as a baseline:
- * - rewrite filepaths to repo-relative
- * - attach meta.runner for environment gating
+ * Trim a Vitest JSON bench report for committing as a baseline:
+ * relative paths, throughput only, and meta.runner.
  */
 import fs from "node:fs";
-import path from "node:path";
+import { stampReport } from "./benchmark-report.mjs";
 
 const [inputPath, runner = "local"] = process.argv.slice(2);
 if (!inputPath) {
@@ -15,27 +14,16 @@ if (!inputPath) {
   process.exit(2);
 }
 
-const root = process.cwd();
 const report = JSON.parse(fs.readFileSync(inputPath, "utf8"));
-
-report.meta = {
-  runner,
-  generatedAt: new Date().toISOString(),
-  toleranceNote: "compare-benchmarks.mjs allows 25% hz regression",
-};
-
-for (const file of report.files ?? []) {
-  if (file.filepath?.startsWith(root)) {
-    file.filepath = path.relative(root, file.filepath);
-  }
-  // Drop volatile Vitest task ids from the committed artifact; compare keys by name.
-  for (const group of file.groups ?? []) {
-    for (const b of group.benchmarks ?? []) {
-      delete b.id;
-      delete b.samples;
-    }
-  }
+let stamped;
+try {
+  stamped = stampReport(report, runner);
+} catch (error) {
+  console.error(error.message);
+  process.exit(1);
 }
 
-fs.writeFileSync(inputPath, JSON.stringify(report, null, 2) + "\n");
-console.log(`Stamped baseline runner=${runner} → ${inputPath}`);
+fs.writeFileSync(inputPath, JSON.stringify(stamped, null, 2) + "\n");
+console.log(
+  `Stamped baseline runner=${runner} benches=${stamped.testResults.length} files → ${inputPath}`
+);

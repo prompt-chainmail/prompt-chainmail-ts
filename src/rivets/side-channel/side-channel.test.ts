@@ -163,7 +163,7 @@ describe("sideChannel()", () => {
     );
   });
 
-  describe("real-artifact smoke test (development model, release_quality:false)", () => {
+  describe("real-artifact smoke test (release model, release_quality:true)", () => {
     it("classifies a known side-channel payload without throwing", async () => {
       const chainmail = new PromptChainmail().forge(sideChannel());
 
