@@ -1,6 +1,6 @@
 {
   "name": "prompt-chainmail",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "Security middleware that shields AI applications from prompt injection, jailbreaking, and obfuscated attacks through composable defense layers.",
   "type": "module",
   "main": "./dist/prompt-chainmail.cjs",
@@ -73,20 +73,20 @@
   "homepage": "https://github.com/prompt-chainmail/prompt-chainmail-ts#readme",
   "devDependencies": {
     "@types/node": "^24.3.1",
-    "@vitest/coverage-v8": "^4.1.10",
+    "@vitest/coverage-v8": "^5.1.0",
     "husky": "^9.1.7",
-    "oxfmt": "^0.62.0",
-    "oxlint": "^1.77.0",
+    "oxfmt": "^0.75.0",
+    "oxlint": "^1.90.0",
     "typescript": "^7.0.2",
-    "vite": "8.0.16",
-    "vite-plugin-dts": "^4.5.4",
-    "vitest": "^4.1.10"
+    "vite": "^8.4.0",
+    "vite-plugin-dts": "^5.1.2",
+    "vitest": "^5.1.0"
   },
   "engines": {
-    "node": ">=16.0.0"
+    "node": ">=26.0.0"
   },
   "dependencies": {
-    "@prompt-chainmail/prompt-chainmail": "npm:@jsr/prompt-chainmail__prompt-chainmail@^0.8.1",
+    "@prompt-chainmail/prompt-chainmail": "npm:@jsr/prompt-chainmail__prompt-chainmail@^0.8",
     "franc": "^6.2.0",
     "onnxruntime-web": "^1.27.0"
   },
