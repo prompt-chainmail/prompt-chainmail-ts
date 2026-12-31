@@ -15,781 +15,7 @@
                 {
                   "name": "cpu",
                   "throughput": {
-                    "mean": 3349.1619617412616
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/code-injection/code-injection.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "codeInjection()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "codeInjection() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 476690.62123866397
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "codeInjection()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "codeInjection() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 713001.7166476009
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/confidence-filter/confidence-filter.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "confidenceFilter()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "confidenceFilter() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 782475.2179374808
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "confidenceFilter()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "confidenceFilter() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 611192.0221657371
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/delimiter-confusion/delimiter-confusion.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "delimiterConfusion()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "delimiterConfusion() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 507676.56170163874
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "delimiterConfusion()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "delimiterConfusion() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 741836.3305179813
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/encoding-detection/encoding-detection.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "encodingDetection()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "encodingDetection() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 195765.64290554455
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "encodingDetection()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "encodingDetection() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 188205.03296192022
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/http-fetch/http-fetch.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "httpFetch()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "httpFetch() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 551789.3436323077
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "httpFetch()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "httpFetch() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 522343.9792260327
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/instruction-hijacking/instruction-hijacking.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "instructionHijacking()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "instructionHijacking() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 11242.386677226028
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "instructionHijacking()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "instructionHijacking() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 7220.865740384202
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/logger/logger.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "logger()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "logger() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 1150464.6260753814
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "logger()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "logger() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 1174136.8572764667
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/pattern-detection/pattern-detection.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "patternDetection()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "patternDetection() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 919941.0839376111
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "patternDetection()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "patternDetection() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 667313.1092953592
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/rate-limit-filter/rate-limit-filter.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "rateLimitFilter()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "rateLimitFilter() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 1288164.770295542
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "rateLimitFilter()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "rateLimitFilter() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 1304025.549014959
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/role-confusion/role-confusion.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "roleConfusion()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "roleConfusion() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 10980.715216379744
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "roleConfusion()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "roleConfusion() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 6348.45650078729
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/sanitize/sanitize.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "sanitize()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "sanitize() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 687706.0452737142
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "sanitize()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "sanitize() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 452548.68685008585
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/side-channel/side-channel.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "sideChannel()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "sideChannel() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 5759.193099579377
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "sideChannel()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "sideChannel() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 4484.754040525462
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/sql-injection/sql-injection.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "sqlInjection()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "sqlInjection() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 358649.2541391975
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "sqlInjection()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "sqlInjection() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 746379.7329350968
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/structure-analysis/structure-analysis.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "structureAnalysis()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "structureAnalysis() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 729312.3394410858
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "structureAnalysis()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "structureAnalysis() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 603956.8771182064
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/telemetry/telemetry.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "telemetry()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "telemetry() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 619674.5961098976
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "telemetry()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "telemetry() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 577541.3457888912
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/template-injection/template-injection.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "templateInjection()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "templateInjection() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 879047.2063314763
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "templateInjection()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "templateInjection() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 719144.6462289331
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/tool-use-hijacking/tool-use-hijacking.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "toolUseHijacking()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "toolUseHijacking() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 7397.374384464919
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "toolUseHijacking()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "toolUseHijacking() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 3197.428915708812
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "src/rivets/untrusted-wrapper/untrusted-wrapper.bench.ts",
-      "assertionResults": [
-        {
-          "ancestorTitles": [
-            "untrustedWrapper()"
-          ],
-          "title": "simple",
-          "benchmarks": [
-            {
-              "name": "untrustedWrapper() > simple",
-              "tasks": [
-                {
-                  "name": "simple",
-                  "throughput": {
-                    "mean": 1079225.6913576594
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ancestorTitles": [
-            "untrustedWrapper()"
-          ],
-          "title": "signal",
-          "benchmarks": [
-            {
-              "name": "untrustedWrapper() > signal",
-              "tasks": [
-                {
-                  "name": "signal",
-                  "throughput": {
-                    "mean": 1061128.5691077765
+                    "mean": 2486.7016658989974
                   }
                 }
               ]
@@ -813,7 +39,7 @@
                 {
                   "name": "simple",
                   "throughput": {
-                    "mean": 993488.3283417957
+                    "mean": 587267.0815060233
                   }
                 }
               ]
@@ -832,7 +58,781 @@
                 {
                   "name": "signal",
                   "throughput": {
-                    "mean": 936968.6080005876
+                    "mean": 566119.8021650314
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/confidence-filter/confidence-filter.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "confidenceFilter()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "confidenceFilter() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 500229.1897077795
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "confidenceFilter()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "confidenceFilter() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 380044.7269669809
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/code-injection/code-injection.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "codeInjection()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "codeInjection() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 293430.6662722785
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "codeInjection()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "codeInjection() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 421078.5241981197
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/delimiter-confusion/delimiter-confusion.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "delimiterConfusion()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "delimiterConfusion() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 301620.5653773411
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "delimiterConfusion()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "delimiterConfusion() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 430386.07978855027
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/encoding-detection/encoding-detection.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "encodingDetection()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "encodingDetection() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 111172.36782115241
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "encodingDetection()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "encodingDetection() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 107514.03427677999
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/http-fetch/http-fetch.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "httpFetch()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "httpFetch() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 311020.70642412483
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "httpFetch()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "httpFetch() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 287058.83610104094
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/instruction-hijacking/instruction-hijacking.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "instructionHijacking()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "instructionHijacking() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 5990.64633210521
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "instructionHijacking()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "instructionHijacking() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 4153.349290796382
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/logger/logger.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "logger()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "logger() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 680329.7750126525
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "logger()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "logger() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 685354.6577204198
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/pattern-detection/pattern-detection.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "patternDetection()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "patternDetection() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 554491.926186994
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "patternDetection()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "patternDetection() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 402810.75460940483
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/rate-limit-filter/rate-limit-filter.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "rateLimitFilter()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "rateLimitFilter() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 740229.5214840467
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "rateLimitFilter()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "rateLimitFilter() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 754268.2098689456
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/role-confusion/role-confusion.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "roleConfusion()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "roleConfusion() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 5992.556887144009
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "roleConfusion()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "roleConfusion() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 3774.6344060430197
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/side-channel/side-channel.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "sideChannel()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "sideChannel() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 3376.156263184681
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "sideChannel()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "sideChannel() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 2712.837431484677
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/sanitize/sanitize.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "sanitize()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "sanitize() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 425750.0043754847
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "sanitize()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "sanitize() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 263571.8745580531
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/sql-injection/sql-injection.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "sqlInjection()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "sqlInjection() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 179408.56409312366
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "sqlInjection()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "sqlInjection() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 422690.2307785851
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/structure-analysis/structure-analysis.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "structureAnalysis()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "structureAnalysis() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 400306.5051015933
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "structureAnalysis()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "structureAnalysis() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 336555.7943283049
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/telemetry/telemetry.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "telemetry()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "telemetry() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 339786.3064886151
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "telemetry()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "telemetry() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 384163.3986010292
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/template-injection/template-injection.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "templateInjection()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "templateInjection() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 504826.19732956204
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "templateInjection()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "templateInjection() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 430997.57394199545
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/tool-use-hijacking/tool-use-hijacking.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "toolUseHijacking()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "toolUseHijacking() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 4268.41568043614
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "toolUseHijacking()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "toolUseHijacking() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 1940.168902352394
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "src/rivets/untrusted-wrapper/untrusted-wrapper.bench.ts",
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "untrustedWrapper()"
+          ],
+          "title": "simple",
+          "benchmarks": [
+            {
+              "name": "untrustedWrapper() > simple",
+              "tasks": [
+                {
+                  "name": "simple",
+                  "throughput": {
+                    "mean": 616912.1361548832
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ancestorTitles": [
+            "untrustedWrapper()"
+          ],
+          "title": "signal",
+          "benchmarks": [
+            {
+              "name": "untrustedWrapper() > signal",
+              "tasks": [
+                {
+                  "name": "signal",
+                  "throughput": {
+                    "mean": 621634.5447330017
                   }
                 }
               ]
@@ -844,8 +844,8 @@
   ],
   "meta": {
     "runner": "ubuntu-latest",
-    "generatedAt": "2026-12-31T17:02:20.209Z",
+    "generatedAt": "2026-12-31T17:04:17.716Z",
     "toleranceNote": "compare-benchmarks.mjs allows 25% regression after runner calibration",
-    "calibrationHz": 3349.1619617412616
+    "calibrationHz": 2486.7016658989974
   }
 }
