@@ -35,7 +35,7 @@ Also available in Python ([`prompt-chainmail-py`](https://github.com/prompt-chai
 - **Compliance Ready** - Built-in audit logging and security event tracking for SOC2/ISO27001
 - **Monitoring Integration** - Native support for Datadog, New Relic, Sentry, and custom telemetry
 
-> The bundled ONNX classifier (pin `2026.12.30`, `release_quality: true`; base64-embedded in the published `dist` bundle) is a 12-head model: macro_f1 ≈ 0.860, macro_recall ≈ 0.911, attack F1 ≈ 0.961, benign false-positive rate ≈ 0.32%. Language recall is at or above 0.80, including Ukrainian.
+> The bundled ONNX classifier (pin `2026.12.31`, `release_quality: true`; base64-embedded in the published `dist` bundle) is a 12-head model: macro_f1 ≈ 0.904, macro_recall ≈ 0.915, attack F1 ≈ 0.963, benign false-positive rate ≈ 0.42%. Language recall is at or above 0.80, including Ukrainian.
 
 ## Quick Start
 

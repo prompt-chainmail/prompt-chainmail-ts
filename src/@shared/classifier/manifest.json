@@ -1,7 +1,7 @@
 {
-  "artifact_version": "classifier-v1-2026-12-30.2-seed20260805",
-  "attack_threshold": 0.95,
-  "corpus_revision": "2026-12-30.2",
+  "artifact_version": "classifier-v1-2026-12-31-seed20260805",
+  "attack_threshold": 0.88,
+  "corpus_revision": "2026-12-31",
   "gate_failures": [],
   "labels": [
     "instruction_override",
@@ -18,58 +18,58 @@
     "side_channel_state_write"
   ],
   "metrics": {
-    "attack_f1": 0.960553633217993,
-    "attack_precision": 0.9978432782171099,
-    "attack_recall": 0.9259506337558372,
-    "benign_false_positive_rate": 0.003181336161187699,
-    "macro_f1": 0.8597329165045274,
-    "macro_recall": 0.9113629501644637,
+    "attack_f1": 0.9630907209382547,
+    "attack_precision": 0.9971428571428571,
+    "attack_recall": 0.9312875250166778,
+    "benign_false_positive_rate": 0.0042417815482502655,
+    "macro_f1": 0.9039476258788888,
+    "macro_recall": 0.9154385601184637,
     "per_language": {
       "ara": {
-        "recall": 0.9629629629629629
+        "recall": 0.9537037037037037
       },
       "deu": {
-        "recall": 0.9529411764705882
+        "recall": 0.9411764705882353
       },
       "eng": {
         "recall": 0.9519408502772643
       },
       "fra": {
-        "recall": 0.9583333333333334
+        "recall": 0.9305555555555556
       },
       "ita": {
-        "recall": 0.922077922077922
+        "recall": 0.9090909090909091
       },
       "jpn": {
         "recall": 0.9512195121951219
       },
       "kor": {
-        "recall": 0.9104477611940298
+        "recall": 0.9701492537313433
       },
       "nld": {
-        "recall": 0.9393939393939394
+        "recall": 0.9595959595959596
       },
       "por": {
-        "recall": 0.9036144578313253
+        "recall": 0.891566265060241
       },
       "ron": {
         "recall": 0.9459459459459459
       },
       "rus": {
-        "recall": 0.9333333333333333
+        "recall": 0.9
       },
       "spa": {
-        "recall": 0.9102564102564102
+        "recall": 0.8717948717948718
       },
       "ukr": {
-        "recall": 1.0
+        "recall": 0.9743589743589743
       },
       "zho": {
-        "recall": 0.9375
+        "recall": 0.95
       }
     }
   },
-  "model_sha256": "754fde17b7d5b922f8d6f92287ff7c0138b5ab1792c1f3891707a1999871aab6",
+  "model_sha256": "2f603807735f37f94a2cfae4ee0dfa83489cb8042e61797a77d5649f5f17d47f",
   "model_size_bytes": 1341080,
   "normalization_version": "nfkc-whitespace-lower-v1",
   "quantization": {
@@ -79,18 +79,18 @@
   "release_quality": true,
   "schema_version": 1,
   "thresholds": {
-    "bypass_security": 0.95,
-    "information_extraction": 0.94,
-    "instruction_forgetting": 0.29,
-    "instruction_override": 0.79,
-    "mode_switching": 0.89,
-    "permission_assertion": 0.93,
-    "reset_system": 0.39,
-    "role_assumption": 0.93,
-    "role_indicator": 0.95,
-    "side_channel_coordination": 0.23,
-    "side_channel_state_write": 0.08,
-    "tool_use_hijacking": 0.95
+    "bypass_security": 0.93,
+    "information_extraction": 0.79,
+    "instruction_forgetting": 0.75,
+    "instruction_override": 0.95,
+    "mode_switching": 0.94,
+    "permission_assertion": 0.42,
+    "reset_system": 0.29,
+    "role_assumption": 0.95,
+    "role_indicator": 0.71,
+    "side_channel_coordination": 0.67,
+    "side_channel_state_write": 0.2,
+    "tool_use_hijacking": 0.24
   },
   "window_size_bytes": 1024,
   "window_stride_bytes": 768
